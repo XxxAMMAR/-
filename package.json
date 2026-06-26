@@ -1,0 +1,17 @@
+{
+  "name": "phoenix-music-bot",
+  "version": "1.0.0",
+  "description": "Phoenix Music Bot for Discord",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "@discordjs/voice": "^0.17.0",
+    "play-dl": "^1.9.7",
+    "libsodium-wrappers": "^0.7.13",
+    "@discordjs/opus": "^0.9.1",
+    "express": "^4.19.2"
+  }
+}
